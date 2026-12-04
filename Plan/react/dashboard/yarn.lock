@@ -1175,10 +1175,10 @@ i18next-chained-backend@5.0.6:
   dependencies:
     "@babel/runtime" "^7.28.4"
 
-i18next-http-backend@4.0.2:
-  version "4.0.2"
-  resolved "https://registry.yarnpkg.com/i18next-http-backend/-/i18next-http-backend-4.0.2.tgz#22ff8ddb13a7d416754996ea25890c5d9dd18702"
-  integrity sha512-oay62dIB2kL7+WHzoUXBjWfL3+mwijD3pQkQkIEaRLhy6kjXxUhrRenV0gInwlCASAaJaDy94+XvYizK+cAGdA==
+i18next-http-backend@4.1.2:
+  version "4.1.2"
+  resolved "https://registry.yarnpkg.com/i18next-http-backend/-/i18next-http-backend-4.1.2.tgz#210f0d5d685b9c720d81c7d3ac4913a96bcde83f"
+  integrity sha512-AwcMCsyzucO7puxbqlGARIkmV4DD4wjC6hOEBq6u8x1f+3CGT5kQGmXPIYsV/r48WCBAyWT+TK4gmCz0bx3lNg==
 
 i18next-localstorage-backend@4.3.2:
   version "4.3.2"
